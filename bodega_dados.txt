@@ -1,0 +1,6 @@
+Bodega: Bodega Seu João | CNPJ: 12.345.678/0001-90
+
+--- CLIENTES ---
+
+--- BEBIDAS ---
+85 - dasd | 186 ml | R$ 153.0 | Estoque: 15 | Teor: 156.0%
